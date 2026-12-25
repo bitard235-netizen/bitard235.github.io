@@ -94,25 +94,19 @@ h2 {
 }
 .counter-label { font-family: "Helvetica Neue", Arial, sans-serif; font-size: .85rem; letter-spacing:.12em; text-transform: uppercase; color: var(--rose); }
 .counter { font-size: 3.4rem; font-weight: 700; color: var(--ink); line-height: 1.2; margin-top: .4rem; }
-.moments {
-  list-style: none;
-  text-align: left;
-  margin: 1.6rem auto 1.4rem;
-  max-width: 560px;
+.poem {
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: rgba(255,247,242,.4);
+  border: 2px dashed var(--rose);
+  border-radius: 20px;
+  max-width: 600px;
 }
-.moments li {
-  padding: .9rem 0 .9rem 2.2rem;
-  position: relative;
-  font-size: 1.05rem;
-  line-height: 1.55;
-  border-bottom: 1px solid rgba(74,44,42,.12);
-}
-.moments li::before {
-  content: "♥";
-  position: absolute;
-  left: 0; top: 1rem;
-  color: var(--rose);
-  font-size: 1.1rem;
+.poem p {
+  font-style: italic;
+  line-height: 1.8;
+  margin: 0.6rem 0;
+  color: var(--ink);
 }
 .closing { font-size: 1.2rem; margin-top: 1.4rem; }
 .final-line {
@@ -129,11 +123,11 @@ h2 {
   border-radius: 16px;
   object-fit: cover;
 }
-@media (max-width: 641px) {
+@media (max-width: 640px) {
   .chapter { padding: 4.4rem 1.4rem 3rem; }
   .counter-block { padding: 1.2rem 1.4rem; }
-  .counter { font-size: 2.6rem; }
-  .moments li { padding-left: 1.8rem; font-size: .98rem; }
+  .poem { padding: 1rem; }
+  .poem p { font-size: 0.95rem; }
 }
 .chapter { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
 .chapter.visible { opacity: 1; transform: none; }
